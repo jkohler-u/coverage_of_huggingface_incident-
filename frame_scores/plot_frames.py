@@ -2,13 +2,20 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 
-df = pd.read_csv("ai_discourse_frame_scores.csv")
+df = pd.read_csv("frame_scores/ai_discourse_frame_scores.csv")
 
 frames = ["attribution", "human_interest", "conflict", "morality", "economic"]
 frame_labels = ["Attribution", "Human interest", "Conflict", "Morality", "Economic"]
 
 # ---- Plot 1: average score by frame, by newspaper (grouped bars) ----
 means = df.groupby("newspaper")[frames].mean()   # rows = newspapers, cols = frames
+
+newspaper_colors = {
+    "Bild": "lightblue",
+    "SZ": "darkblue",
+    "NYP": "orange",
+    "NYT": "darkred",
+}
 
 x = np.arange(len(frames))
 n_papers = len(means)
@@ -17,7 +24,8 @@ width = 0.8 / n_papers
 fig, ax = plt.subplots(figsize=(9, 5))
 for i, (paper, row) in enumerate(means.iterrows()):
     offset = (i - (n_papers - 1) / 2) * width
-    ax.bar(x + offset, row.values, width, label=paper)
+    ax.bar(x + offset, row.values, width, label=paper,
+           color=newspaper_colors.get(paper))
 
 ax.set_xticks(x)
 ax.set_xticklabels(frame_labels)
@@ -35,9 +43,8 @@ rng = np.random.default_rng(0)
 
 papers = sorted(df["newspaper"].dropna().unique())
 
-# One fixed color per newspaper, reused across all frames
-palette = plt.cm.tab10.colors if len(papers) <= 10 else plt.cm.tab20.colors
-color_map = {paper: palette[i % len(palette)] for i, paper in enumerate(papers)}
+# Reuse the newspaper colors defined for Plot 1
+color_map = {paper: newspaper_colors.get(paper) for paper in papers}
 
 for j, frame in enumerate(frames):
     for paper in papers:
