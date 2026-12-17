@@ -1,0 +1,120 @@
+id,newspaper,annotator,date,topics,mapped_topics
+2026-09-18-NYP-XXX-Inside,NYP,j,18.09.26,(monetary) interrelatedness of the ai and ai control bubble,(monetary) interrelatedness of the ai and ai control bubble
+2026-09-13-NYP-XXX-Trump,NYP,j,13.09.26,perspecitves on the ai race,perspecitves on the ai race
+2026-09-14_SZ_XXX_Außer-Kontrolle,SZ,r,2026-09-14,essay response dario amodei,essay response dario amodei
+2026-09-12_SZ_XXX_Bremsmanöver,SZ,r,2026-09-12,essay dario amodei,essay dario amodei
+2026-10-09-NYP-XXX-Here,NYP,j,09.10.26,explanation ai,explanation ai
+2026-09-14-NYP-XXX-White,NYP,j,14.09.26,ai regulation,ai regulation
+2026-09-17-NYP-XXX-Andrew,NYP,j,17.09.26,ai self replicating,ai self replicating
+2026-09-18-NYP-XXX-Anthropic,NYP,j,18.09.26,ai for disease treatment,ai for disease treatment
+2026-09-17-NYP-XXX-OpenAI,NYP,j,17.09.26,ai alignment,ai alignment
+2026-09-04_SZ_XXX_Das-fühlt,SZ,r,2026-09-04,alignment,alignment
+2026-07-23_SZ_XXX_KI-startet,SZ,r,2026-07-23,ai development,ai development
+2026-09-23-NYP-XXX-Bernie,NYP,j,23.09.26,bill to slwo ai development,langeramere entwicklung ki
+2026-09-17-NYP-XXX-Chinese,NYP,j,17.09.26,call to increase chinese development,call to increase chinese development
+2026-09-30-NYP-XXX-China,NYP,j,30.09.26,breach risk in chinese models,breach risk in chinese models
+2026-08-19-Bild-XXX-Nach,Bild,j,19.08.26,trainingspause ai models,entwicklungsstopp astra
+2026-09-28-Bild-XXX-Alarm,Bild,j,28.09.26,trainingspause neuses openai modell,entwicklungsstopp astra
+2026-09-29-Bild-XXX-Wegen,Bild,j,29.09.26,sicherheitsbedenken neues openai modell,entwicklungsstopp astra
+2026-08-19-Bild-XXX-Nach,Bild,j,19.08.26,sicherheitsmaßnahmen openai,sicherheitsmaßnahmen openai
+2026-08-13-NYP-XXX-OpenAI,NYP,j,13.08.26,dresser leaving openai,dresser leaving openai
+2026-08-13-NYP-XXX-OpenAI,NYP,j,13.08.26,executives leaving openai,dresser leaving openai
+2026-10-01_NYT_XXX__AI,NYT,r,2026-10-01,f.d.c. investigation into openai,f.d.c. investigation into openai
+2026-09-30-NYP-XXX-FTC,NYP,j,30.09.26,risk investigation,risk investigation
+2026-09-26_SZ_XXX_Nach-Datenleck,SZ,r,2026-09-26,openai internal investigation,openai internal investigation
+2026-09-27_SZ_XXX_Open-AI,SZ,r,2026-09-27,openai pausing training,openai pausing training
+2026-08-10-NYP-XXX-OpenAI,NYP,j,10.08.26,openai stopping training,entwicklungsstopp astra
+2026-07-21_SZ_XXX_KI,SZ,r,2026-07-21,openai / hugging face incident,openai / hugging face incident
+2026-09-14_SZ_XXX_Schöpfer,SZ,r,2026-09-14,openai / hugging-face incident,openai / hugging-face incident
+2026-09-05_NYT_XXX_After,NYT,r,2026-09-05,openai / hugging face incident report,openai / hugging face incident report
+2026-09-04_SZ_XXX_Das-fühlt,SZ,r,2026-09-04,openai / hugging face independent incident report,openai / hugging face independent incident report
+2026-07-23-NYP-XXX-Meta,NYP,j,23.07.26,hugging face incident,hugging face incident
+2026-07-22-NYP-XXX-OpenAI,NYP,j,22.07.26,hugginface incident,hugging face incident
+2026-07-25-Bild-XXX-OpenAI,Bild,j,25.07.26,huggingface hack,hugging face incident
+2026-09-03-NYP-XXX-Nvidia,NYP,j,03.09.26,nvidida buying huggingface,nvidida buying huggingface
+2026-09-10-NYP-XXX-OpenAI,NYP,j,10.09.26,senate investigation of hugging face,senate investigation of hugging face
+2026-09-27_SZ_XXX_Open-AI,SZ,r,2026-09-27,openai communication of rogue ai incidents,openai communication of rogue ai incidents
+2026-09-26_SZ_XXX_Nach-Datenleck,SZ,r,2026-09-26,rogue ai incidents,rogue ai incidents
+2026-09-28_SZ_XXX_OpenAI,SZ,r,2026-09-28,rogue ai incident,rogue ai incident
+2026-09-17-NYP-XXX-OpenAI,NYP,j,17.09.26,reporting ai incidents,reporting ai incidents
+2026-09-28_NYT_XXX_Insight,NYT,r,2026-09-28,parse (start-up) report of incident (urls),parse (start-up) report of incident (urls)
+2026-10-14-NYP-XXX-AI,NYP,j,14.10.26,ai techis sponsoring midterms,ai techis sponsoring midterms
+2026-10-20-NYP-XXX-We,NYP,j,20.10.26,ai consciousness,ai consciousness
+2026-09-27-NYP-XXX-AI,NYP,j,27.09.26,ai breaches,ki-zwischenfälle
+2026-09-24-NYP-XXX-OpenAI,NYP,j,24.09.25,openai breaches,ki-zwischenfälle
+2026-09-23-NYP-XXX-OpenAI,NYP,j,23.09.26,openai breach in australia,hacking gym website
+2026-09-30_NYT_XXX_OpenAI_Says,NYT,r,2026-09-30,openai gpt-6.1 astra held back,openai gpt-6.1 astra held back
+2026-09-30_NYT_XXX_OpenAI,NYT,r,2026-09-30,openai dots release,openai dots release
+2026-08-25_NYT_XXX_Sneak,NYT,r,2026-08-25,open source,open source
+2026-09-30_NYT_XXX_OpenAI_Failed,NYT,r,2026-09-30,openai security policy,openai security policy
+2026-09-10-NYP-XXX-OpenAI,NYP,j,10.09.26,openai using websites to communicate,openai using websites to communicate
+2026-10-15_NYT_XXX_OpenAI,NYT,r,2026-10-15,openai bugging device,openai bugging device
+2026-09-30_SZ_XXX_Es,SZ,r,2026-09-30,ai in finance,ai in finance
+2026-07-22_SZ_XXX_KI,SZ,r,2026-07-22,ai safety,ai safety
+2026-09-04_SZ_XXX_Das-fühlt,SZ,r,2026-09-04,eu ai act,eu ai act
+2026-09-17-NYP-XXX-Lawler,NYP,j,17.09.26,stop rogue ai act,langeramere entwicklung ki
+2026-09-21-NYP-XXX-Treasury,NYP,j,21.09.26,discussion over ai regulation,ai regulation
+2026-11-17_NYT_XXX_California,NYT,r,2026-11-17,california suing openai over lax safeguards,california suing openai over lax safeguards
+2026-10-01-NYP-XXX-OpenAI,NYP,j,01.10.26,fireing of 3 openai employees,fireing of 3 openai employees
+2026-07-23_SZ_XXX_Wie,SZ,r,2026-07-23,research directions / ai development,research directions / ai development
+2026-09-12-NYP-XXX-AI,NYP,j,12.09.26,danger of the rate of development,langeramere entwicklung ki
+2026-08-11-NYP-XXX-AI,NYP,j,11.08.26,danger ai agents,danger ai agents
+2026-08-10-NYP-XXX-OpenAI,NYP,j,10.08.26,danger of ai,danger ai agents
+2026-10-13-NYP-XXX-AI,NYP,j,13.10.26,ng's view on ai doom,ng's view on ai doom
+2026-09-09-NYP-XXX-Anthropic,NYP,j,09.09.26,ai doom,ai doom
+2026-07-24_SZ_Gastbeitrag_Das-kalte,SZ,r,2026-07-24,doomsday,doomsday
+2026-09-15_SZ_XXX_Wollen,SZ,r,2026-09-15,doomsday narrative,doomsday narrative
+2026-09-19-NYP-XXX-OpenAI,NYP,j,19.09.26,doomsday discussion,ai doom
+2026-09-12_SZ_XXX_Bremsmanöver,SZ,r,2026-09-12,börsengang verschoben,börsengang verschoben
+2026-09-13-Bild-XXX-Wegen,Bild,j,13.09.26,verzögerter börsengang openai,verzögerter börsengang openai
+2026-09-29-NYP-XXX-Anthropic,NYP,j,29.09.26,anthropics bösen gang,anthropics bösen gang
+2026-07-31_SZ_XXX_Auch,SZ,r,2026-07-31,attacks anthropic ai,attacks anthropic ai
+2026-07-23-NYP-XXX-Meta,NYP,j,23.07.26,metas ai campain,metas ai campain
+2026-09-05_NYT_XXX_After,NYT,r,2026-09-05,transparency,transparency
+2026-07-30-Bild-XXX-KI,Bild,j,30.07.26,zugangsdaten,zugangsdaten
+2026-10-10-Bild-XXX-Panne,Bild,j,10.10.26,umgang mit ki alleingängen,umgang mit ki alleingängen
+2026-08-19-Bild-XXX-Nach,Bild,j,19.08.26,warnung als werbung,warnung als werbung
+2026-08-11-NYP-XXX-AI,NYP,j,11.08.26,hacking gym website,hacking gym website
+2026-08-01-Bild-XXX-Lächerlich,Bild,j,31.07.26,cybersecurity,cyber threat
+2026-07-23-NYP-XXX-Meta,NYP,j,23.07.26,cybersecurty,cyber threat
+2026-08-07-Bild-XXX-Sicherheitsbedenken,Bild,j,07.08.26,cybersicherheit,cyber threat
+2026-11-18-NYP-XXX-US,NYP,j,18.11.26,cyber threat,cyber threat
+2026-07-31-Bild-XXX-Nach,Bild,j,01.08.26,cyberangriff claude,cyberangriff claude
+2026-08-06-Bild-XXX-Meta,Bild,j,06.08.26,cyberangriff meta modell,cyberangriff meta modell
+2026-09-17_NYT_XXX_City,NYT,r,2026-09-17,city council meeting ny,city council meeting ny
+2026-09-09-NYP-XXX-Anthropic,NYP,j,09.09.26,coxon quiting,dresser leaving openai
+2026-09-10-NYP-XXX-AI,NYP,j,10.09.26,coxons warning,ai doom
+2026-10-15_NYT_XXX_OpenAI,NYT,r,2026-10-15,corporate espionage,corporate espionage
+2026-09-10-NYP-XXX-AI,NYP,j,10.09.26,ai for propaganda,ai for propaganda
+2026-10-07-Bild-XXX-Wikipedia,Bild,j,07.10.26,openai agenten auf wikipedia,openai agenten auf wikipedia
+2026-10-04-NYP-XXX-Trump,NYP,j,04.10.26,super inteligence force,super inteligence force
+2026-10-10-Bild-XXX-Panne,Bild,j,10.10.26,versehentliche interationen ki & behörden,versehentliche interationen ki & behörden
+2026-09-17-Bild-XXX-OpenAI,Bild,j,17.09.26,ki interagiert mit (späteren version) von sich selst,ai self replicating
+2026-09-26-Bild-XXX-Dutzende,Bild,j,26.09.26,ki handelt über ihren handlungspielraum,umgang mit ki alleingängen
+2026-09-13-Bild-XXX-Wegen,Bild,j,13.09.26,langeramere entwicklung ki,langeramere entwicklung ki
+2026-08-07-Bild-XXX-Sicherheitsbedenken,Bild,j,07.08.26,entwicklungsstopp astra,entwicklungsstopp astra
+2026-09-09-Bild-XXX-Ex,Bild,j,09.09.26,kündigung coxon,dresser leaving openai
+2026-10-09-NYP-XXX-AI,NYP,j,09.10.26,"report on what do do in case of ""revolt""","report on what do do in case of ""revolt"""
+2026-09-13_NYT_XXX_King,NYT,r,2026-09-13,meeting k. charles iii and ai leaders,meeting k. charles iii and ai leaders
+2026-09-21-NYP-XXX-OpenAI,NYP,j,21.09.26,talks betwenn altman and amodei about stress tests,talks betwenn altman and amodei about stress tests
+2026-10-04-NYP-XXX-Inside,NYP,j,06.10.26,book about researches at tech firms,book about researches at tech firms
+2026-07-30-Bild-XXX-KI,Bild,j,30.07.26,notaus-schalter,notaus-schalter
+2026-08-06-Bild-XXX-Meta,Bild,j,06.08.26,ki-zwischenfälle,ki-zwischenfälle
+2026-08-20_SZ_Essay_Warten,SZ,r,2026-08-29,ki-risiken,ki-risiken
+2026-10-01_SZ_XXX_Und-dann,SZ,r,2026-10-01,rsi,rsi
+2026-08-01-Bild-XXX-Lächerlich,Bild,j,31.07.26,gefahr ki,danger ai agents
+2026-11-18_NYT_XXX_OpenAI,NYT,r,2026-11-18,dealbook summit,dealbook summit
+2026-07-25-Bild-XXX-OpenAI,Bild,j,25.07.26,webeperspektive,warnung als werbung
+2026-08-31-Bild-XXX-Alamierende,Bild,j,31.08.26,ki die sich regeln wiedersetzt,umgang mit ki alleingängen
+2026-08-26_NYT_XXX_Open,NYT,r,2026-08-26,glm 5.3 release,glm 5.3 release
+2026-08-07-NYP-XXX-AI,NYP,j,07.08.26,models trained to create viruses,ai for disease treatment
+2026-09-30_NYT_XXX_OpenAI_Says_It,NYT,r,2026-09-30,australia medicare hack,australia medicare hack
+2026-09-26-Bild-XXX-Dutzende,Bild,j,26.09.26,upload von nutzerbildern,zugangsdaten
+2026-10-30-NYP-XXX-Influx,NYP,j,30.10.26,risk of forgein nationals spying,risk of forgein nationals spying
+2026-09-23_NYT_XXX_As,NYT,r,2026-09-23,rogue ai incidents (one being openai / hugging face incident),rogue ai incidents (one being openai / hugging face incident)
+2026-11-17_SZ_XXX_Das-Fernsehen,SZ,r,2026-11-17,instadocs netflix,instadocs netflix
+2026-07-22-Bild-XXX-ChatGPT,Bild,j,22.07.26,mythos sperre,mythos sperre
+2026-07-24_SZ_XXX_Diese,SZ,r,2026-07-24,konkurrenzkampf,konkurrenzkampf
+2026-09-14-NYP-XXX-White,NYP,j,14.09.26,ai resposibilty for,ai doom
+2026-07-24_SZ_Gastbeitrag_Das-kalte,SZ,r,2026-07-24,credibility ai firms,credibility ai firms
+2026-08-28_NYT_XXX_Tech,NYT,r,2026-08-28,cyberattack warning letter by > 100 major technology companies,cyberattack warning letter by > 100 major technology companies

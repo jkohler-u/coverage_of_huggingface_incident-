@@ -36,5 +36,4 @@ X = sub[cols].replace({"y": 1, "Y": 1, "n": 0, "N": 0}).fillna(0).astype(float).
 scores = X @ L                            # n_articles x 5 frame scores
 sub[["attribution", "human_interest", "conflict", "morality", "economic"]] = scores
 
-# Save the frame scores to a new CSV file
 sub.to_csv("ai_discourse_frame_scores.csv", index=False)
